@@ -8,4 +8,6 @@ import bo.backend.backend_spring.usuarios.model.UsuarioModel;
 
 public interface UsuarioRepository extends JpaRepository<UsuarioModel, String> {
     Optional<UsuarioModel> findByPersonal_Codp(Integer codp);
+
+    Optional<UsuarioModel> findByLoginAndEstado(String login, Integer estado);
 }
